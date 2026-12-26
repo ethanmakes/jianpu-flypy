@@ -21,3 +21,5 @@
 数字键盘和符号键盘用元书内置的，未做定制。横屏和 iPad 复用竖屏配置，未真机验证。
 
 键谱三件套：[网站](https://ethanmakes.github.io/jianpu/) · [Mac 悬浮窗](https://github.com/ethanmakes/jianpu-desktop) · 本皮肤
+
+认可并感谢 [LINUX DO](https://linux.do) 社区。
